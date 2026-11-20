@@ -1,1 +1,29 @@
-{}
+{
+  "https://admin.garirentbd.com": {
+    "down": false
+  },
+  "https://admin.lostintrails.com": {
+    "down": false
+  },
+  "https://admin.thetoletbd.com": {
+    "down": false
+  },
+  "https://garirentbd.com": {
+    "down": false
+  },
+  "https://lostintrails.com": {
+    "down": false
+  },
+  "https://myadmin.mysticbengal.com": {
+    "down": false
+  },
+  "https://mysticbengal.com": {
+    "down": false
+  },
+  "https://thetoletbd.com": {
+    "down": false
+  },
+  "https://thetoletbd.com/api/demands/public?limit=1": {
+    "down": false
+  }
+}
