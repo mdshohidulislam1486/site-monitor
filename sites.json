@@ -1,0 +1,11 @@
+[
+  { "name": "TheToLetBD", "url": "https://thetoletbd.com" },
+  { "name": "TheToLetBD admin", "url": "https://admin.thetoletbd.com" },
+  { "name": "TheToLetBD API + database", "url": "https://thetoletbd.com/api/demands/public?limit=1" },
+  { "name": "GariRentBD", "url": "https://garirentbd.com" },
+  { "name": "GariRentBD admin", "url": "https://admin.garirentbd.com" },
+  { "name": "Lost in Trails", "url": "https://lostintrails.com" },
+  { "name": "Lost in Trails admin", "url": "https://admin.lostintrails.com" },
+  { "name": "Mystic Bengal", "url": "https://mysticbengal.com" },
+  { "name": "Mystic Bengal admin", "url": "https://myadmin.mysticbengal.com" }
+]
