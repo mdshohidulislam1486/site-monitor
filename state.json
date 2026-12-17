@@ -15,13 +15,13 @@
     "down": false
   },
   "https://myadmin.mysticbengal.com": {
-    "alerted": "2026-12-17T10:13:30.886938+00:00",
+    "alerted": "2026-12-17T16:36:00.452024+00:00",
     "down": true,
     "reason": "URLError: timed out",
     "since": "2026-12-17T10:13:30.886938+00:00"
   },
   "https://mysticbengal.com": {
-    "alerted": "2026-12-17T10:13:30.886938+00:00",
+    "alerted": "2026-12-17T16:36:00.452024+00:00",
     "down": true,
     "reason": "URLError: timed out",
     "since": "2026-12-17T10:13:30.886938+00:00"
