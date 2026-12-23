@@ -15,10 +15,16 @@
     "down": false
   },
   "https://myadmin.mysticbengal.com": {
-    "down": false
+    "alerted": "2026-12-23T03:09:22.533463+00:00",
+    "down": true,
+    "reason": "URLError: timed out",
+    "since": "2026-12-23T03:09:22.533463+00:00"
   },
   "https://mysticbengal.com": {
-    "down": false
+    "alerted": "2026-12-23T03:09:22.533463+00:00",
+    "down": true,
+    "reason": "URLError: timed out",
+    "since": "2026-12-23T03:09:22.533463+00:00"
   },
   "https://thetoletbd.com": {
     "down": false
